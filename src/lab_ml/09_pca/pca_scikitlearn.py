@@ -9,7 +9,7 @@ import pandas as pd
 from sklearn.preprocessing import StandardScaler
 
 # How to run:
-# mac: python3 src/lab_ml/09_pca/pca_sckilearn.py
+# mac: python3 src/lab_ml/09_pca/pca_scikitlearn.py
 
 
 def plot_decision_regions(X,
